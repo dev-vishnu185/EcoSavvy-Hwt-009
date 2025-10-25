@@ -1,0 +1,460 @@
+[
+  {
+    "brand": "Gits",
+    "name": "Gulab Jamun Mix",
+    "variants": [
+      "200g",
+      "500g"
+    ],
+    "ingredients": [
+      "Milk solids",
+      "Wheat flour",
+      "Baking soda"
+    ],
+    "packaging": "box",
+    "image": "https://m.media-amazon.com/images/I/71rj5u0XqKL._SL1500_.jpg",
+    "code": "8901155101111"
+  },
+  {
+    "brand": "Aashirvaad",
+    "name": "Instant Poha",
+    "variants": [
+      "80g"
+    ],
+    "ingredients": [
+      "Flattened rice",
+      "Spices",
+      "Salt",
+      "Peanuts"
+    ],
+    "packaging": "plastic pouch",
+    "image": "https://m.media-amazon.com/images/I/71q7Qz7zGOL._SL1500_.jpg",
+    "code": "8904063212788"
+  },
+  {
+    "brand": "Aashirvaad",
+    "name": "Sharbati Atta",
+    "variants": [
+      "5kg"
+    ],
+    "ingredients": [
+      "Whole wheat flour"
+    ],
+    "packaging": "paper bag",
+    "image": "https://m.media-amazon.com/images/I/81Zzq5N7Z9L._SL1500_.jpg",
+    "code": "8902901029857"
+  },
+  {
+    "brand": "ITC Kitchens of India",
+    "name": "Dal Bukhara",
+    "variants": [
+      "285g"
+    ],
+    "ingredients": [
+      "Black gram",
+      "Butter",
+      "Cream",
+      "Spices"
+    ],
+    "packaging": "retort pouch",
+    "image": "https://m.media-amazon.com/images/I/81g9p7ZzJXL._SL1500_.jpg",
+    "code": "0841905010110"
+  },
+  {
+    "brand": "ITC Kitchens of India",
+    "name": "Paneer Butter Masala",
+    "variants": [
+      "285g"
+    ],
+    "ingredients": [
+      "Paneer",
+      "Tomato",
+      "Butter",
+      "Spices"
+    ],
+    "packaging": "retort pouch",
+    "image": "https://m.media-amazon.com/images/I/81cZz7zJZKL._SL1500_.jpg",
+    "code": "8901042957319"
+  },
+  {
+    "brand": "Haldiram’s",
+    "name": "Bhujia",
+    "variants": [
+      "200g",
+      "400g"
+    ],
+    "ingredients": [
+      "Gram flour",
+      "Edible oil",
+      "Spices",
+      "Salt"
+    ],
+    "packaging": "plastic pouch",
+    "image": "https://m.media-amazon.com/images/I/71pZz7zJZzL._SL1500_.jpg",
+    "code": "8904004400779"
+  },
+  {
+    "brand": "Haldiram’s",
+    "name": "Soan Papdi",
+    "variants": [
+      "250g",
+      "500g"
+    ],
+    "ingredients": [
+      "Sugar",
+      "Gram flour",
+      "Ghee",
+      "Cardamom"
+    ],
+    "packaging": "box",
+    "image": "https://m.media-amazon.com/images/I/81Zz7zJZzL._SL1500_.jpg",
+    "code": "8904004405415"
+  },
+  {
+    "brand": "Bikaji",
+    "name": "Bikaneri Bhujia",
+    "variants": [
+      "200g",
+      "400g"
+    ],
+    "ingredients": [
+      "Moong dal",
+      "Edible oil",
+      "Spices",
+      "Salt"
+    ],
+    "packaging": "plastic pouch",
+    "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg",
+    "code": "8906005500090"
+  },
+  {
+    "brand": "Farmley",
+    "name": "Peri Peri Makhana",
+    "variants": [
+      "100g"
+    ],
+    "ingredients": [
+      "Fox nuts",
+      "Peri peri seasoning",
+      "Salt"
+    ],
+    "packaging": "paper pouch",
+    "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg",
+    "code": "8906120108126"
+  },
+  {
+    "brand": "Parle",
+    "name": "Monaco",
+    "variants": [
+      "75g",
+      "150g"
+    ],
+    "ingredients": [
+      "Wheat flour",
+      "Salt",
+      "Sugar",
+      "Edible oil"
+    ],
+    "packaging": "plastic wrapper",
+    "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg",
+    "code": "7622210998095"
+  },
+  {
+    "brand": "Britannia",
+    "name": "Good Day Cashew",
+    "variants": [
+      "100g",
+      "200g"
+    ],
+    "ingredients": [
+      "Wheat flour",
+      "Sugar",
+      "Cashew",
+      "Butter"
+    ],
+    "packaging": "plastic wrapper",
+    "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg",
+    "code": "8901063093409"
+  },
+  {
+    "brand": "Cadbury Dairy Milk",
+    "name": "Dairy Milk Silk",
+    "variants": [
+      "60g",
+      "150g",
+      "250g"
+    ],
+    "ingredients": [
+      "Milk solids",
+      "Sugar",
+      "Cocoa butter",
+      "Cocoa solids",
+      "Emulsifiers"
+    ],
+    "packaging": "plastic wrapper",
+    "image": "https://m.media-amazon.com/images/I/71xZz7zJZzL._SL1500_.jpg",
+    "code": "7622201762193"
+  },
+  {
+    "brand": "Cadbury Dairy Milk",
+    "name": "Dairy Milk Fruit & Nut",
+    "variants": [
+      "36g",
+      "100g"
+    ],
+    "ingredients": [
+      "Milk solids",
+      "Sugar",
+      "Cocoa",
+      "Almonds",
+      "Raisins"
+    ],
+    "packaging": "plastic wrapper",
+    "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg",
+    "code": "7622201149611"
+  },
+  {
+    "brand": "KitKat",
+    "name": "KitKat 4 Finger",
+    "variants": [
+      "37g"
+    ],
+    "ingredients": [
+      "Wheat flour",
+      "Sugar",
+      "Cocoa solids",
+      "Milk solids"
+    ],
+    "packaging": "foil wrapper",
+    "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg",
+    "code": "40052397"
+  },
+  {
+    "brand": "Perk",
+    "name": "Perk Double",
+    "variants": [
+      "30g"
+    ],
+    "ingredients": [
+      "Wheat flour",
+      "Sugar",
+      "Cocoa solids",
+      "Milk solids"
+    ],
+    "packaging": "plastic wrapper",
+    "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg",
+    "code": "7622201758660"
+  },
+  {
+    "brand": "Snickers",
+    "name": "Snickers Mini",
+    "variants": [
+      "22g",
+      "40g"
+    ],
+    "ingredients": [
+      "Peanuts",
+      "Caramel",
+      "Nougat",
+      "Milk chocolate"
+    ],
+    "packaging": "plastic wrapper",
+    "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg",
+    "code": "5000159562454"
+  },
+  {
+    "brand": "Amul",
+    "name": "Amul Kool Elaichi",
+    "variants": [
+      "200ml"
+    ],
+    "ingredients": [
+      "Milk",
+      "Sugar",
+      "Cardamom flavor"
+    ],
+    "packaging": "PET bottle",
+    "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg",
+    "code": "8901262152228"
+  },
+  {
+    "brand": "Amul",
+    "name": "Amul Lassi",
+    "variants": [
+      "200ml"
+    ],
+    "ingredients": [
+      "Curd",
+      "Sugar",
+      "Salt",
+      "Spices"
+    ],
+    "packaging": "PET bottle",
+    "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg",
+    "code": "8901262200189"
+  },
+  {
+    "brand": "Paper Boat",
+    "name": "Jaljeera",
+    "variants": [
+      "200ml"
+    ],
+    "ingredients": [
+      "Water",
+      "Cumin",
+      "Black salt",
+      "Mint"
+    ],
+    "packaging": "recyclable pouch",
+    "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg",
+    "code": "0810524031608"
+  },
+  {
+    "brand": "Paper Boat",
+    "name": "Thandai",
+    "variants": [
+      "200ml"
+    ],
+    "ingredients": [
+      "Milk",
+      "Almonds",
+      "Cardamom",
+      "Saffron"
+    ],
+    "packaging": "recyclable pouch",
+    "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg",
+    "code": "8906008591354"
+  },
+  {
+    "brand": "Frooti",
+    "name": "Mango Drink",
+    "variants": [
+      "200ml",
+      "1.2L",
+      "2L"
+    ],
+    "ingredients": [
+      "Mango pulp",
+      "Sugar",
+      "Water",
+      "Citric acid"
+    ],
+    "packaging": "PET bottle",
+    "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg",
+    "code": "8902579001360"
+  },
+  {
+    "brand": "Real (Dabur)",
+    "name": "Mixed Fruit Juice",
+    "variants": [
+      "1L"
+    ],
+    "ingredients": [
+      "Apple",
+      "Pineapple",
+      "Orange",
+      "Grapes",
+      "Sugar"
+    ],
+    "packaging": "Tetra pack",
+    "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg",
+    "code": "8851013767495"
+  },
+  {
+    "brand": "Slice",
+    "name": "Mango Drink",
+    "variants": [
+      "600ml",
+      "1.2L",
+      "1.75L"
+    ],
+    "ingredients": [
+      "Mango pulp",
+      "Sugar",
+      "Water"
+    ],
+    "packaging": "PET bottle",
+    "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg",
+    "code": "8902579001360"
+  },
+  {
+    "brand": "Bailley (Parle)",
+    "name": "Packaged Drinking Water",
+    "variants": [
+      "500ml",
+      "1L",
+      "2L",
+      "5L",
+      "20L"
+    ],
+    "ingredients": [
+      "Water"
+    ],
+    "packaging": "PET bottle",
+    "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg",
+    "code": "8902080504060"
+  },
+  {
+    "brand": "Bisleri",
+    "name": "Mineral Water",
+    "variants": [
+      "250ml",
+      "500ml",
+      "1L",
+      "2L",
+      "5L",
+      "20L"
+    ],
+    "ingredients": [
+      "Water"
+    ],
+    "packaging": "PET bottle",
+    "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg",
+    "code": "3800091500130"
+  },
+  {
+    "brand": "Bisleri",
+    "name": "Club Soda",
+    "variants": [
+      "750ml"
+    ],
+    "ingredients": [
+      "Carbonated water"
+    ],
+    "packaging": "PET bottle",
+    "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg",
+    "code": "5000169009192"
+  },
+  {
+    "brand": "Himalayan (Tata)",
+    "name": "Natural Mineral Water",
+    "variants": [
+      "300ml",
+      "750ml",
+      "1L"
+    ],
+    "ingredients": [
+      "Mineral water"
+    ],
+    "packaging": "glass bottle",
+    "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg",
+    "code": "8002270000515"
+  },
+  {
+    "brand": "Tata Gluco+",
+    "name": "Orange Burst",
+    "variants": [
+      "180ml",
+      "200ml"
+    ],
+    "ingredients": [
+      "Glucose",
+      "Orange juice concentrate",
+      "Iron",
+      "Minerals"
+    ],
+    "packaging": "plastic cup",
+    "image": "https://5.imimg.com/data5/SELLER/Default/2024/9/452523507/NW/WZ/OG/232531304/tata-gluco-orange-drink-1000x1000.jpeg",
+    "code": "9310179005142"
+  }
+]

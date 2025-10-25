@@ -1,0 +1,640 @@
+{
+  "MTR": {
+    "products": [
+      {
+        "name": "Ready-to-eat Rajma",
+        "variants": [
+          "285g"
+        ],
+        "ingredients": [
+          "Rajma",
+          "Tomato puree",
+          "Spices",
+          "Salt"
+        ],
+        "packaging": "retort pouch",
+        "image": "https://m.media-amazon.com/images/I/71Zq0Z7+5gL._SL1500_.jpg"
+      },
+      {
+        "name": "Instant Pongal",
+        "variants": [
+          "250g"
+        ],
+        "ingredients": [
+          "Rice",
+          "Moong dal",
+          "Spices",
+          "Salt"
+        ],
+        "packaging": "plastic tray",
+        "image": "https://m.media-amazon.com/images/I/61v9Z5W9VZL._SL1000_.jpg"
+      }
+    ]
+  },
+  "Gits": {
+    "products": [
+      {
+        "name": "Gulab Jamun Mix",
+        "variants": [
+          "200g",
+          "500g"
+        ],
+        "ingredients": [
+          "Milk solids",
+          "Wheat flour",
+          "Baking soda"
+        ],
+        "packaging": "box",
+        "image": "https://m.media-amazon.com/images/I/71rj5u0XqKL._SL1500_.jpg"
+      },
+      {
+        "name": "Khaman Dhokla Mix",
+        "variants": [
+          "180g"
+        ],
+        "ingredients": [
+          "Chickpea flour",
+          "Citric acid",
+          "Salt"
+        ],
+        "packaging": "box",
+        "image": "https://m.media-amazon.com/images/I/71J0z9z5KXL._SL1500_.jpg"
+      }
+    ]
+  },
+  "Aashirvaad": {
+    "products": [
+      {
+        "name": "Instant Poha",
+        "variants": [
+          "80g"
+        ],
+        "ingredients": [
+          "Flattened rice",
+          "Spices",
+          "Salt",
+          "Peanuts"
+        ],
+        "packaging": "plastic pouch",
+        "image": "https://m.media-amazon.com/images/I/71q7Qz7zGOL._SL1500_.jpg"
+      },
+      {
+        "name": "Sharbati Atta",
+        "variants": [
+          "5kg"
+        ],
+        "ingredients": [
+          "Whole wheat flour"
+        ],
+        "packaging": "paper bag",
+        "image": "https://m.media-amazon.com/images/I/81Zzq5N7Z9L._SL1500_.jpg"
+      }
+    ]
+  },
+  "ITC Kitchens of India": {
+    "products": [
+      {
+        "name": "Dal Bukhara",
+        "variants": [
+          "285g"
+        ],
+        "ingredients": [
+          "Black gram",
+          "Butter",
+          "Cream",
+          "Spices"
+        ],
+        "packaging": "retort pouch",
+        "image": "https://m.media-amazon.com/images/I/81g9p7ZzJXL._SL1500_.jpg"
+      },
+      {
+        "name": "Paneer Butter Masala",
+        "variants": [
+          "285g"
+        ],
+        "ingredients": [
+          "Paneer",
+          "Tomato",
+          "Butter",
+          "Spices"
+        ],
+        "packaging": "retort pouch",
+        "image": "https://m.media-amazon.com/images/I/81cZz7zJZKL._SL1500_.jpg"
+      }
+    ]
+  },
+
+  "Haldiram’s": {
+    "products": [
+      {
+        "name": "Bhujia",
+        "variants": [
+          "200g",
+          "400g"
+        ],
+        "ingredients": [
+          "Gram flour",
+          "Edible oil",
+          "Spices",
+          "Salt"
+        ],
+        "packaging": "plastic pouch",
+        "image": "https://m.media-amazon.com/images/I/71pZz7zJZzL._SL1500_.jpg"
+      },
+      {
+        "name": "Soan Papdi",
+        "variants": [
+          "250g",
+          "500g"
+        ],
+        "ingredients": [
+          "Sugar",
+          "Gram flour",
+          "Ghee",
+          "Cardamom"
+        ],
+        "packaging": "box",
+        "image": "https://m.media-amazon.com/images/I/81Zz7zJZzL._SL1500_.jpg"
+      }
+    ]
+  },
+  "Bikaji": {
+    "products": [
+      {
+        "name": "Bikaneri Bhujia",
+        "variants": [
+          "200g",
+          "400g"
+        ],
+        "ingredients": [
+          "Moong dal",
+          "Edible oil",
+          "Spices",
+          "Salt"
+        ],
+        "packaging": "plastic pouch",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      }
+    ]
+  },
+  "Balaji Wafers": {
+    "products": [
+      {
+        "name": "Masala Wafers",
+        "variants": [
+          "90g",
+          "150g"
+        ],
+        "ingredients": [
+          "Potato",
+          "Edible oil",
+          "Spices",
+          "Salt"
+        ],
+        "packaging": "plastic wrapper",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      }
+    ]
+  },
+  "Bingo!": {
+    "products": [
+      {
+        "name": "Mad Angles Peri Peri",
+        "variants": [
+          "80g"
+        ],
+        "ingredients": [
+          "Corn flour",
+          "Edible oil",
+          "Spices",
+          "Salt"
+        ],
+        "packaging": "plastic wrapper",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      }
+    ]
+  },
+  "Too Yumm!": {
+    "products": [
+      {
+        "name": "Veggie Sticks Masala",
+        "variants": [
+          "90g"
+        ],
+        "ingredients": [
+          "Multigrain flour",
+          "Edible oil",
+          "Spices",
+          "Salt"
+        ],
+        "packaging": "plastic wrapper",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      }
+    ]
+  },
+  "Farmley": {
+    "products": [
+      {
+        "name": "Peri Peri Makhana",
+        "variants": [
+          "100g"
+        ],
+        "ingredients": [
+          "Fox nuts",
+          "Peri peri seasoning",
+          "Salt"
+        ],
+        "packaging": "paper pouch",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      }
+    ]
+  },
+  "Parle": {
+    "products": [
+      {
+        "name": "Monaco",
+        "variants": [
+          "75g",
+          "150g"
+        ],
+        "ingredients": [
+          "Wheat flour",
+          "Salt",
+          "Sugar",
+          "Edible oil"
+        ],
+        "packaging": "plastic wrapper",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      }
+    ]
+  },
+  "Britannia": {
+    "products": [
+      {
+        "name": "Good Day Cashew",
+        "variants": [
+          "100g",
+          "200g"
+        ],
+        "ingredients": [
+          "Wheat flour",
+          "Sugar",
+          "Cashew",
+          "Butter"
+        ],
+        "packaging": "plastic wrapper",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      }
+    ]
+  },
+  "Cadbury Dairy Milk": {
+    "products": [
+      {
+        "name": "Dairy Milk Silk",
+        "variants": [
+          "60g",
+          "150g",
+          "250g"
+        ],
+        "ingredients": [
+          "Milk solids",
+          "Sugar",
+          "Cocoa butter",
+          "Cocoa solids",
+          "Emulsifiers"
+        ],
+        "packaging": "plastic wrapper",
+        "image": "https://m.media-amazon.com/images/I/71xZz7zJZzL._SL1500_.jpg"
+      },
+      {
+        "name": "Dairy Milk Fruit & Nut",
+        "variants": [
+          "36g",
+          "100g"
+        ],
+        "ingredients": [
+          "Milk solids",
+          "Sugar",
+          "Cocoa",
+          "Almonds",
+          "Raisins"
+        ],
+        "packaging": "plastic wrapper",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      }
+    ]
+  },
+  "KitKat": {
+    "products": [
+      {
+        "name": "KitKat 4 Finger",
+        "variants": [
+          "37g"
+        ],
+        "ingredients": [
+          "Wheat flour",
+          "Sugar",
+          "Cocoa solids",
+          "Milk solids"
+        ],
+        "packaging": "foil wrapper",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      }
+    ]
+  },
+  "Munch": {
+    "products": [
+      {
+        "name": "Munch Crunchilicious",
+        "variants": [
+          "20g",
+          "40g"
+        ],
+        "ingredients": [
+          "Wheat flour",
+          "Sugar",
+          "Cocoa solids",
+          "Milk solids"
+        ],
+        "packaging": "plastic wrapper",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      }
+    ]
+  },
+  "Perk": {
+    "products": [
+      {
+        "name": "Perk Double",
+        "variants": [
+          "30g"
+        ],
+        "ingredients": [
+          "Wheat flour",
+          "Sugar",
+          "Cocoa solids",
+          "Milk solids"
+        ],
+        "packaging": "plastic wrapper",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      }
+    ]
+  },
+  "Milky Bar": {
+    "products": [
+      {
+        "name": "Milky Bar Classic",
+        "variants": [
+          "25g",
+          "50g"
+        ],
+        "ingredients": [
+          "Milk solids",
+          "Sugar",
+          "Vanilla flavor",
+          "Emulsifiers"
+        ],
+        "packaging": "plastic wrapper",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      }
+    ]
+  },
+  "Snickers": {
+    "products": [
+      {
+        "name": "Snickers Mini",
+        "variants": [
+          "22g",
+          "40g"
+        ],
+        "ingredients": [
+          "Peanuts",
+          "Caramel",
+          "Nougat",
+          "Milk chocolate"
+        ],
+        "packaging": "plastic wrapper",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      }
+    ]
+  },
+ "Amul": {
+  "products": [
+    {
+      "name": "Amul Kool Elaichi",
+      "variants": [
+        "200ml"
+      ],
+      "ingredients": [
+        "Milk",
+        "Sugar",
+        "Cardamom flavor"
+      ],
+      "packaging": "PET bottle",
+      "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+    },
+    {
+      "name": "Amul Lassi",
+      "variants": [
+        "200ml"
+      ],
+      "ingredients": [
+        "Curd",
+        "Sugar",
+        "Salt",
+        "Spices"
+      ],
+      "packaging": "PET bottle",
+      "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+    },
+    {
+      "name": "Amul Paneer",
+      "variants": [
+        "200g",
+        "500g"
+      ],
+      "ingredients": [
+        "Milk",
+        "Citric acid"
+      ],
+      "packaging": "plastic tray",
+      "image": "https://m.media-amazon.com/images/I/61JZz7zJZSL._SL1000_.jpg"
+    }
+  ]
+},
+  "Paper Boat": {
+    "products": [
+      {
+        "name": "Jaljeera",
+        "variants": [
+          "200ml"
+        ],
+        "ingredients": [
+          "Water",
+          "Cumin",
+          "Black salt",
+          "Mint"
+        ],
+        "packaging": "recyclable pouch",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      },
+      {
+        "name": "Thandai",
+        "variants": [
+          "200ml"
+        ],
+        "ingredients": [
+          "Milk",
+          "Almonds",
+          "Cardamom",
+          "Saffron"
+        ],
+        "packaging": "recyclable pouch",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      }
+    ]
+  },
+  "Frooti": {
+    "products": [
+      {
+        "name": "Mango Drink",
+        "variants": [
+          "200ml",
+          "1.2L",
+          "2L"
+        ],
+        "ingredients": [
+          "Mango pulp",
+          "Sugar",
+          "Water",
+          "Citric acid"
+        ],
+        "packaging": "PET bottle",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      }
+    ]
+  },
+  "Real (Dabur)": {
+    "products": [
+      {
+        "name": "Mixed Fruit Juice",
+        "variants": [
+          "1L"
+        ],
+        "ingredients": [
+          "Apple",
+          "Pineapple",
+          "Orange",
+          "Grapes",
+          "Sugar"
+        ],
+        "packaging": "Tetra pack",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      }
+    ]
+  },
+  "Slice": {
+    "products": [
+      {
+        "name": "Mango Drink",
+        "variants": [
+          "600ml",
+          "1.2L",
+          "1.75L"
+        ],
+        "ingredients": [
+          "Mango pulp",
+          "Sugar",
+          "Water"
+        ],
+        "packaging": "PET bottle",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      }
+    ]
+  },
+  "Bailley (Parle)": {
+    "products": [
+      {
+        "name": "Packaged Drinking Water",
+        "variants": [
+          "500ml",
+          "1L",
+          "2L",
+          "5L",
+          "20L"
+        ],
+        "ingredients": [
+          "Water"
+        ],
+        "packaging": "PET bottle",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      }
+    ]
+  },
+  "Bisleri": {
+    "products": [
+      {
+        "name": "Mineral Water",
+        "variants": [
+          "250ml",
+          "500ml",
+          "1L",
+          "2L",
+          "5L",
+          "20L"
+        ],
+        "ingredients": [
+          "Water"
+        ],
+        "packaging": "PET bottle",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      },
+      {
+        "name": "Club Soda",
+        "variants": [
+          "750ml"
+        ],
+        "ingredients": [
+          "Carbonated water"
+        ],
+        "packaging": "PET bottle",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      }
+    ]
+  },
+  "Himalayan (Tata)": {
+    "products": [
+      {
+        "name": "Natural Mineral Water",
+        "variants": [
+          "300ml",
+          "750ml",
+          "1L"
+        ],
+        "ingredients": [
+          "Mineral water"
+        ],
+        "packaging": "glass bottle",
+        "image": "https://m.media-amazon.com/images/I/71Zz7zJZzL._SL1500_.jpg"
+      }
+    ]
+  },
+  "Tata Gluco+": {
+    "products": [
+      {
+        "name": "Orange Burst",
+        "variants": [
+          "180ml",
+          "200ml"
+        ],
+        "ingredients": [
+          "Glucose",
+          "Orange juice concentrate",
+          "Iron",
+          "Minerals"
+        ],
+        "packaging": "plastic cup",
+        "image": "https://5.imimg.com/data5/SELLER/Default/2024/9/452523507/NW/WZ/OG/232531304/tata-gluco-orange-drink-1000x1000.jpeg"
+      }
+    ]
+  }
+}
